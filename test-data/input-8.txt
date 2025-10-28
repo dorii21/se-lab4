@@ -1,0 +1,4 @@
+#Same as input-3 but secondary store is empty
+GT4500,2,0,0,0
+TORPEDO,SINGLE #Fire once so secondary store is Next
+TORPEDO,SINGLE #Secondary is empty, should fire primary again
