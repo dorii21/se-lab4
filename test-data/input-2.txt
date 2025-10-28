@@ -1,0 +1,4 @@
+#Alternating Firing
+GT4500,10,0,10,0
+TORPEDO,SINGLE #Fire from the primary store
+TORPEDO,SINGLE #Fire from the secondary store

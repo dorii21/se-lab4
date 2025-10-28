@@ -1,0 +1,3 @@
+#Next store is empty
+GT4500,0,0,10,0
+TORPEDO,SINGLE #Fire from the secondary store, although primary is Next
